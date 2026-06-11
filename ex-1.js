@@ -6,7 +6,7 @@ let getJohnProfile = () => {
       () =>
         resolve({
           name: "John",
-          age: 20,
+          age:                                                                                                                                         20,
           hobbies: ["Coding", "Football"],
         }),
       1000
@@ -14,3 +14,6 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+getJohnProfile().catch (function(data) {
+  console.log(data)
+});
