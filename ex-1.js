@@ -14,6 +14,6 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
-getJohnProfile().catch (function(data) {
+getJohnProfile().then(function(data) {
   console.log(data)
 });
