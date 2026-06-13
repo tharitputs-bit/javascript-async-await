@@ -1,5 +1,4 @@
 //Exercise #1
-
 let getJohnProfile = () => {
   return new Promise(function (resolve) {
     setTimeout(
@@ -14,3 +13,6 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+getJohnProfile();
+getJohnProfile().then((data)=>{console.log(data);
+})

@@ -33,3 +33,6 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+getJohnProfile().then((nameInfo)=>{console.log(nameInfo)})
+.then(getJohnOrders)
+.then((orderInfo)=>{console.log(orderInfo)})

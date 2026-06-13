@@ -33,3 +33,14 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+async function getInfo() {
+  try{
+    let result = await getJohnProfile()
+    console.log(result);
+    let orderResult = await getJohnOrders()
+    console.log(orderResult);
+  }catch{
+
+  }
+}
+getInfo()
